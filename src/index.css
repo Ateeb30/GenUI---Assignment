@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Colour tokens per variant (RGB triplets, used through Tailwind's brand/ink/... colours). */
+:root,
+html[data-variant='default'] {
+  --brand: 0 87 168; /* Haier-style blue */
+  --brand-dark: 0 58 120;
+  --accent: 0 160 233;
+  --page: 255 255 255;
+  --surface: 244 246 249;
+  --ink: 34 34 34;
+  --muted: 102 110 120;
+  --line: 222 226 232;
+}
+html[data-variant='calm'] {
+  --brand: 84 116 107; /* muted sage */
+  --brand-dark: 58 84 77;
+  --accent: 140 160 152;
+  --page: 247 246 242;
+  --surface: 255 255 255;
+  --ink: 52 62 60;
+  --muted: 112 122 119;
+  --line: 222 224 218;
+}
+html[data-variant='standard'] {
+  --brand: 29 78 137;
+  --brand-dark: 18 52 96;
+  --accent: 52 120 196;
+  --page: 255 255 255;
+  --surface: 245 247 250;
+  --ink: 30 41 59;
+  --muted: 100 116 139;
+  --line: 226 232 240;
+}
+html[data-variant='explore'] {
+  --brand: 0 92 185;
+  --brand-dark: 0 56 128;
+  --accent: 255 122 69;
+  --page: 243 245 251;
+  --surface: 255 255 255;
+  --ink: 24 28 40;
+  --muted: 96 104 124;
+  --line: 224 228 238;
+}
+
+html {
+  /* Always show the scrollbar so page width never jumps between short and long pages. */
+  overflow-y: scroll;
+  background: rgb(var(--page));
+}
+body {
+  margin: 0;
+  min-width: 1280px;
+  background: rgb(var(--page));
+  color: rgb(var(--ink));
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Calm variant: no motion anywhere. */
+html[data-variant='calm'] *,
+html[data-variant='calm'] *::before,
+html[data-variant='calm'] *::after {
+  transition: none !important;
+  animation: none !important;
+}
+
+.focus-ring:focus-visible {
+  outline: 3px solid rgb(var(--accent));
+  outline-offset: 2px;
+}

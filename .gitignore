@@ -1,0 +1,16 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.log
+.DS_Store
+
+# Study data file (kept out of the repo)
+GenUI Task.pdf
+
+# Local editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+*.local
+.env

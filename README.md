@@ -8,6 +8,35 @@ structure and wording of the Haier Pakistan homepage (haier.com/pk) and serves i
 > Research prototype for an IBA HCI study. Not affiliated with Haier. All images are placeholder colour blocks or simple
 > SVG drawings, the logo is a plain text wordmark, and all products, dealers and news items are dummy data.
 
+## Live site
+
+**https://ateeb30.github.io/GenUI---Assignment/**
+
+| What | Link |
+|---|---|
+| Start a full study session | https://ateeb30.github.io/GenUI---Assignment/#/start?pid=P01 |
+| Researcher panel (sessions, CSV export) | https://ateeb30.github.io/GenUI---Assignment/#/admin |
+
+**Browse a variant (no study session, nothing logged)**
+
+| Variant | Link |
+|---|---|
+| default | https://ateeb30.github.io/GenUI---Assignment/#/?variant=default |
+| calm | https://ateeb30.github.io/GenUI---Assignment/#/?variant=calm |
+| standard | https://ateeb30.github.io/GenUI---Assignment/#/?variant=standard |
+| explore | https://ateeb30.github.io/GenUI---Assignment/#/?variant=explore |
+
+**Single-condition links (one variant + one task set; replace `P01` with the participant ID)**
+
+| Variant | Set A | Set B |
+|---|---|---|
+| default | https://ateeb30.github.io/GenUI---Assignment/#/?variant=default&pid=P01&set=A | https://ateeb30.github.io/GenUI---Assignment/#/?variant=default&pid=P01&set=B |
+| calm | https://ateeb30.github.io/GenUI---Assignment/#/?variant=calm&pid=P01&set=A | https://ateeb30.github.io/GenUI---Assignment/#/?variant=calm&pid=P01&set=B |
+| standard | https://ateeb30.github.io/GenUI---Assignment/#/?variant=standard&pid=P01&set=A | https://ateeb30.github.io/GenUI---Assignment/#/?variant=standard&pid=P01&set=B |
+| explore | https://ateeb30.github.io/GenUI---Assignment/#/?variant=explore&pid=P01&set=A | https://ateeb30.github.io/GenUI---Assignment/#/?variant=explore&pid=P01&set=B |
+
+Study data recorded on the live site is saved in the visitor's own browser. Export it from `#/admin` in that same browser.
+
 ---
 
 ## Contents
